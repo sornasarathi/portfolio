@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Portfolio • Your Name</title>
+    <meta name="description" content="A minimalist, modern portfolio with elegant motion and a sketchy electronic components background." />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Animated background canvas -->
+    <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a href="#" class="brand" aria-label="Home">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" class="brand-mark" role="img" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="8" class="brand-bg"></rect>
+          <path d="M10 22L16 8L22 22M12.5 17h7" class="brand-stroke"></path>
+        </svg>
+        <span class="brand-text">Your Name</span>
+      </a>
+      <nav class="nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="controls">
+        <button id="themeToggle" class="btn ghost" type="button" aria-label="Toggle theme">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+
+        <div class="menu">
+          <button id="menuToggle" class="btn ghost icon" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="optionsMenu" aria-label="Options">
+            <span class="kebab" aria-hidden="true"></span>
+          </button>
+          <div id="optionsMenu" class="menu-popover" role="menu" aria-hidden="true">
+            <div class="menu-row">
+              <label class="menu-label">Accent color</label>
+              <label class="accent-picker small" title="Accent color">
+                <input type="color" id="accentPicker" aria-label="Pick accent color" />
+                <span class="swatch"></span>
+              </label>
+            </div>
+            <div class="menu-row">
+              <label class="menu-label" for="cursorSelect">Cursor icon</label>
+              <select id="cursorSelect" class="select">
+                <option value="resistor">Resistor</option>
+                <option value="ic">IC</option>
+                <option value="transistor">Transistor</option>
+                <option value="plus">Plus</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="blob b1"></div>
+          <div class="blob b2"></div>
+          <div class="grid"></div>
+        </div>
+        <div class="hero-inner">
+          <p class="eyebrow reveal">Designer • Developer • Creator</p>
+          <h1 class="headline reveal">Minimalist portfolio with elegant motion and electronic vibes.</h1>
+          <p class="subhead reveal">
+            Clean layout, trendy accent colors, and a sketchy electronics field drifting in the background—
+            gently reacting to your cursor.
+          </p>
+          <div class="cta-row reveal">
+            <a href="#work" class="btn primary">View Work</a>
+          </div>
+          <div class="stats reveal">
+            <div class="stat">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">30+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">10</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-head">
+          <h2 class="section-title reveal">About</h2>
+          <p class="section-desc reveal">
+            I build thoughtful experiences with a focus on clarity, performance, and craft. My work blends visual design,
+            front-end engineering, and a love for subtle motion.
+          </p>
+        </div>
+        <div class="about-grid">
+          <article class="card reveal">
+            <h3>What I do</h3>
+            <p>
+              UI/UX design, component systems, responsive web apps, and design-to-code execution with accessibility and
+              performance in mind.
+            </p>
+          </article>
+          <article class="card reveal">
+            <h3>How I work</h3>
+            <p>
+              Iterative, collaborative, transparent communication. I value clean code, reliable delivery, and lasting
+              maintainability.
+            </p>
+          </article>
+          <article class="card reveal">
+            <h3>Tools</h3>
+            <p>Figma, Web Platform APIs, TypeScript, React, CSS architecture, and modern build tooling.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="section-head">
+          <h2 class="section-title reveal">Selected Work</h2>
+          <p class="section-desc reveal">A few featured cards. Replace with your real projects and links.</p>
+        </div>
+        <div class="work-grid">
+          <a class="work-card tilt reveal" href="#" aria-label="Project One">
+            <div class="work-media gradient g1"></div>
+            <div class="work-meta">
+              <h3>Project One</h3>
+              <p>Brand site with motion-first interactions.</p>
+            </div>
+          </a>
+          <a class="work-card tilt reveal" href="#" aria-label="Project Two">
+            <div class="work-media gradient g2"></div>
+            <div class="work-meta">
+              <h3>Project Two</h3>
+              <p>Design system with accessible components.</p>
+            </div>
+          </a>
+          <a class="work-card tilt reveal" href="#" aria-label="Project Three">
+            <div class="work-media gradient g3"></div>
+            <div class="work-meta">
+              <h3>Project Three</h3>
+              <p>High-performance landing page.</p>
+            </div>
+          </a>
+          <a class="work-card tilt reveal" href="#" aria-label="Project Four">
+            <div class="work-media gradient g4"></div>
+            <div class="work-meta">
+              <h3>Project Four</h3>
+              <p>Experimental visuals and WebGL accents.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="section-head">
+          <h2 class="section-title reveal">Contact</h2>
+          <p class="section-desc reveal">
+            Interested in working together? Let’s talk.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <a class="card reveal" href="mailto:you@example.com">
+            <h3>Email</h3>
+            <p>you@example.com</p>
+          </a>
+          <a class="card reveal" href="#" target="_blank" rel="noopener">
+            <h3>LinkedIn</h3>
+            <p>linkedin.com/in/your-handle</p>
+          </a>
+          <a class="card reveal" href="#" target="_blank" rel="noopener">
+            <h3>GitHub</h3>
+            <p>github.com/your-handle</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Your Name. Built with care.</p>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
