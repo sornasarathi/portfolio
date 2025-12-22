@@ -1,192 +1,308 @@
-<!doctype html>
-<html lang="en" data-theme="light">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-    <title>Portfolio • Your Name</title>
-    <meta name="description" content="A minimalist, modern portfolio with elegant motion and a sketchy electronic components background." />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <!-- Animated background canvas -->
-    <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sorna Sarathi — Electronics Portfolio</title>
+  <meta name="description" content="Light, minimalistic electronics student portfolio showcasing projects, skills, and education." />
+  <meta property="og:title" content="Sorna Sarathi — Electronics Portfolio" />
+  <meta property="og:description" content="Light, minimalistic electronics student portfolio showcasing projects, skills, and education." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- System font stack for minimal design; uncomment below to use Inter:
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header">
-      <a href="#" class="brand" aria-label="Home">
-        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" class="brand-mark" role="img" aria-hidden="true">
-          <rect x="2" y="2" width="28" height="28" rx="8" class="brand-bg"></rect>
-          <path d="M10 22L16 8L22 22M12.5 17h7" class="brand-stroke"></path>
-        </svg>
-        <span class="brand-text">Your Name</span>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-icon" aria-hidden="true">⌁</span>
+        <span class="brand-text">Sorna Sarathi</span>
       </a>
-      <nav class="nav">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#work" class="nav-link">Work</a>
-        <a href="#contact" class="nav-link">Contact</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav id="primary-nav" class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact" class="btn btn-accent">Contact</a></li>
+        </ul>
       </nav>
-      <div class="controls">
-        <button id="themeToggle" class="btn ghost" type="button" aria-label="Toggle theme">
-          <span class="theme-icon" aria-hidden="true"></span>
-        </button>
+    </div>
+  </header>
 
-        <div class="menu">
-          <button id="menuToggle" class="btn ghost icon" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="optionsMenu" aria-label="Options">
-            <span class="kebab" aria-hidden="true"></span>
-          </button>
-          <div id="optionsMenu" class="menu-popover" role="menu" aria-hidden="true">
-            <div class="menu-row">
-              <label class="menu-label">Accent color</label>
-              <label class="accent-picker small" title="Accent color">
-                <input type="color" id="accentPicker" aria-label="Pick accent color" />
-                <span class="swatch"></span>
-              </label>
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="section hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">Electronics Engineering Student</h1>
+          <p class="hero-subtitle">
+            Building circuits, embedded systems, and IoT prototypes. Focused on practical problem-solving and clean designs.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#" aria-label="Download Resume">Download Resume</a>
+            <a class="btn btn-ghost" href="#projects">View Projects</a>
+          </div>
+          <div class="hero-meta">
+            <a href="https://github.com/sornasarathi" target="_blank" rel="noopener" aria-label="GitHub Profile">GitHub</a>
+            <span class="dot">•</span>
+            <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn Profile">LinkedIn</a>
+            <span class="dot">•</span>
+            <a href="mailto:you@example.com" aria-label="Email">you@example.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <p class="lead">
+          I’m a fresher passionate about electronics and embedded systems. I enjoy designing PCBs, writing firmware, and integrating sensors for real-world applications.
+          My current interests include low-power IoT devices, signal conditioning, and microcontroller-based automation.
+        </p>
+        <ul class="inline-list">
+          <li>Location: City, Country</li>
+          <li>Open to: Internships, Junior roles, Project collaborations</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="grid skills-grid">
+          <div class="card">
+            <h3>Circuit Design</h3>
+            <ul>
+              <li>Analog + Digital circuits</li>
+              <li>Power regulation and protection</li>
+              <li>Signal conditioning</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Microcontrollers</h3>
+            <ul>
+              <li>Arduino, STM32, ESP32</li>
+              <li>Raspberry Pi (Linux + GPIO)</li>
+              <li>Embedded C/C++</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Tools</h3>
+            <ul>
+              <li>KiCad / Altium basics</li>
+              <li>MATLAB / Simulink</li>
+              <li>LabVIEW, LTspice</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Test & Debug</h3>
+            <ul>
+              <li>Oscilloscope, Multimeter</li>
+              <li>Logic analyzer</li>
+              <li>JTAG/SWD debugging</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Connectivity</h3>
+            <ul>
+              <li>UART, I2C, SPI</li>
+              <li>BLE, Wi‑Fi</li>
+              <li>MQTT basics</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Software</h3>
+            <ul>
+              <li>Python scripting</li>
+              <li>Version control (Git)</li>
+              <li>Basic web dashboards</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="grid project-grid">
+          <!-- Project Card 1 -->
+          <article class="card project-card">
+            <div class="card-media" aria-hidden="true">
+              <!-- Minimal placeholder graphic -->
+              <svg width="100%" height="100%" viewBox="0 0 320 180" role="img" aria-label="Project cover">
+                <rect width="320" height="180" fill="#f2f5f9"></rect>
+                <path d="M40 90 h240" stroke="#9dbcf7" stroke-width="6"/>
+                <circle cx="80" cy="90" r="12" fill="#1e90ff"/>
+                <circle cx="160" cy="90" r="12" fill="#1e90ff"/>
+                <circle cx="240" cy="90" r="12" fill="#1e90ff"/>
+              </svg>
             </div>
-            <div class="menu-row">
-              <label class="menu-label" for="cursorSelect">Cursor icon</label>
-              <select id="cursorSelect" class="select">
-                <option value="resistor">Resistor</option>
-                <option value="ic">IC</option>
-                <option value="transistor">Transistor</option>
-                <option value="plus">Plus</option>
-              </select>
+            <div class="card-body">
+              <h3>IoT Temperature Logger</h3>
+              <p>ESP32-based sensor node with BLE/Wi‑Fi, logs temperature/humidity and uploads data to a simple web dashboard.</p>
+              <ul class="tags">
+                <li>ESP32</li>
+                <li>MQTT</li>
+                <li>PCB</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">GitHub Repo</a>
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="card project-card">
+            <div class="card-media" aria-hidden="true">
+              <svg width="100%" height="100%" viewBox="0 0 320 180" role="img" aria-label="Project cover">
+                <rect width="320" height="180" fill="#f2f5f9"></rect>
+                <path d="M60 60 v60 h200" stroke="#9dbcf7" stroke-width="6" fill="none"/>
+                <rect x="80" y="70" width="60" height="40" fill="#1e90ff"/>
+                <circle cx="260" cy="120" r="10" fill="#1e90ff"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <h3>DC Motor Controller</h3>
+              <p>STM32-based PWM motor driver with current sensing and PID speed control; designed a 2-layer PCB in KiCad.</p>
+              <ul class="tags">
+                <li>STM32</li>
+                <li>PID</li>
+                <li>KiCad</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">GitHub Repo</a>
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Schematic</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="card project-card">
+            <div class="card-media" aria-hidden="true">
+              <svg width="100%" height="100%" viewBox="0 0 320 180" role="img" aria-label="Project cover">
+                <rect width="320" height="180" fill="#f2f5f9"></rect>
+                <path d="M60 120 h200" stroke="#9dbcf7" stroke-width="6"/>
+                <path d="M160 60 v120" stroke="#9dbcf7" stroke-width="6"/>
+                <rect x="140" y="80" width="40" height="40" fill="#1e90ff"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <h3>Signal Conditioning Board</h3>
+              <p>Designed and tested an analog front-end for sensor signals (op-amp filtering, level shifting, and ADC interfacing).</p>
+              <ul class="tags">
+                <li>Analog</li>
+                <li>Op-amps</li>
+                <li>ADC</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">GitHub Repo</a>
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Datasheet</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>B.E. Electronics & Communication Engineering</h3>
+              <p>Institute Name — City | 2021–2025</p>
+              <p>Relevant coursework: Digital Electronics, Embedded Systems, Signals & Systems, Control Systems.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Higher Secondary</h3>
+              <p>School Name — City | 2019–2021</p>
+              <p>Focus: Physics, Chemistry, Mathematics.</p>
             </div>
           </div>
         </div>
       </div>
-    </header>
+    </section>
 
-    <main>
-      <section class="hero">
-        <div class="hero-bg" aria-hidden="true">
-          <div class="blob b1"></div>
-          <div class="blob b2"></div>
-          <div class="grid"></div>
-        </div>
-        <div class="hero-inner">
-          <p class="eyebrow reveal">Designer • Developer • Creator</p>
-          <h1 class="headline reveal">Minimalist portfolio with elegant motion and electronic vibes.</h1>
-          <p class="subhead reveal">
-            Clean layout, trendy accent colors, and a sketchy electronics field drifting in the background—
-            gently reacting to your cursor.
-          </p>
-          <div class="cta-row reveal">
-            <a href="#work" class="btn primary">View Work</a>
-          </div>
-          <div class="stats reveal">
-            <div class="stat">
-              <span class="stat-num">5+</span>
-              <span class="stat-label">Years Experience</span>
-            </div>
-            <div class="stat">
-              <span class="stat-num">30+</span>
-              <span class="stat-label">Projects</span>
-            </div>
-            <div class="stat">
-              <span class="stat-num">10</span>
-              <span class="stat-label">Happy Clients</span>
-            </div>
-          </div>
-        </div>
-      </section>
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <ul class="list">
+          <li>Embedded Systems Fundamentals — Provider (Year)</li>
+          <li>PCB Design with KiCad — Provider (Year)</li>
+          <li>MATLAB for Engineers — Provider (Year)</li>
+        </ul>
+      </div>
+    </section>
 
-      <section id="about" class="section">
-        <div class="section-head">
-          <h2 class="section-title reveal">About</h2>
-          <p class="section-desc reveal">
-            I build thoughtful experiences with a focus on clarity, performance, and craft. My work blends visual design,
-            front-end engineering, and a love for subtle motion.
-          </p>
-        </div>
-        <div class="about-grid">
-          <article class="card reveal">
-            <h3>What I do</h3>
-            <p>
-              UI/UX design, component systems, responsive web apps, and design-to-code execution with accessibility and
-              performance in mind.
-            </p>
-          </article>
-          <article class="card reveal">
-            <h3>How I work</h3>
-            <p>
-              Iterative, collaborative, transparent communication. I value clean code, reliable delivery, and lasting
-              maintainability.
-            </p>
-          </article>
-          <article class="card reveal">
-            <h3>Tools</h3>
-            <p>Figma, Web Platform APIs, TypeScript, React, CSS architecture, and modern build tooling.</p>
-          </article>
-        </div>
-      </section>
+    <!-- Achievements -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <ul class="list">
+          <li>Runner-up in Campus IoT Hackathon (Year)</li>
+          <li>Published a beginner-friendly guide on ADC interfacing (Blog/Medium, Year)</li>
+          <li>Led student club workshop on Arduino basics (Year)</li>
+        </ul>
+      </div>
+    </section>
 
-      <section id="work" class="section">
-        <div class="section-head">
-          <h2 class="section-title reveal">Selected Work</h2>
-          <p class="section-desc reveal">A few featured cards. Replace with your real projects and links.</p>
-        </div>
-        <div class="work-grid">
-          <a class="work-card tilt reveal" href="#" aria-label="Project One">
-            <div class="work-media gradient g1"></div>
-            <div class="work-meta">
-              <h3>Project One</h3>
-              <p>Brand site with motion-first interactions.</p>
-            </div>
-          </a>
-          <a class="work-card tilt reveal" href="#" aria-label="Project Two">
-            <div class="work-media gradient g2"></div>
-            <div class="work-meta">
-              <h3>Project Two</h3>
-              <p>Design system with accessible components.</p>
-            </div>
-          </a>
-          <a class="work-card tilt reveal" href="#" aria-label="Project Three">
-            <div class="work-media gradient g3"></div>
-            <div class="work-meta">
-              <h3>Project Three</h3>
-              <p>High-performance landing page.</p>
-            </div>
-          </a>
-          <a class="work-card tilt reveal" href="#" aria-label="Project Four">
-            <div class="work-media gradient g4"></div>
-            <div class="work-meta">
-              <h3>Project Four</h3>
-              <p>Experimental visuals and WebGL accents.</p>
-            </div>
-          </a>
-        </div>
-      </section>
-
-      <section id="contact" class="section">
-        <div class="section-head">
-          <h2 class="section-title reveal">Contact</h2>
-          <p class="section-desc reveal">
-            Interested in working together? Let’s talk.
-          </p>
-        </div>
-        <div class="contact-grid">
-          <a class="card reveal" href="mailto:you@example.com">
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p>Have an opportunity or collaboration in mind? Feel free to reach out.</p>
+        <div class="contact-cards">
+          <a class="card contact-card" href="mailto:you@example.com" aria-label="Send an email">
             <h3>Email</h3>
             <p>you@example.com</p>
           </a>
-          <a class="card reveal" href="#" target="_blank" rel="noopener">
-            <h3>LinkedIn</h3>
-            <p>linkedin.com/in/your-handle</p>
-          </a>
-          <a class="card reveal" href="#" target="_blank" rel="noopener">
+          <a class="card contact-card" href="https://github.com/sornasarathi" target="_blank" rel="noopener" aria-label="Visit GitHub profile">
             <h3>GitHub</h3>
-            <p>github.com/your-handle</p>
+            <p>@sornasarathi</p>
+          </a>
+          <a class="card contact-card" href="#" target="_blank" rel="noopener" aria-label="Visit LinkedIn profile">
+            <h3>LinkedIn</h3>
+            <p>LinkedIn Profile</p>
           </a>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
+  </main>
 
-    <footer class="site-footer">
-      <p>© <span id="year"></span> Your Name. Built with care.</p>
-    </footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Sorna Sarathi. Built with HTML, CSS, and JS.</p>
+    </div>
+  </footer>
 
-    <script src="./script.js" defer></script>
-  </body>
+  <script src="script.js"></script>
+</body>
 </html>
